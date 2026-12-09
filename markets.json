@@ -1,0 +1,587 @@
+{
+  "relay": "0x4AcDa6a7fa4ff67e18e43107Eca09562E9Cdc74C",
+  "chainId": 99901,
+  "beacon": {
+    "address": "0x34F13C5F1EaC992913467f2a6C1aDd07AF477eB2",
+    "chainId": 999
+  },
+  "price": "raw / 10^pxDecimals",
+  "markets": [
+    {
+      "place": 0,
+      "asset": "HYPE",
+      "name": "Hyperliquid",
+      "category": "Crypto",
+      "coin": "HYPE",
+      "perp": 159,
+      "pxDecimals": 4
+    },
+    {
+      "place": 1,
+      "asset": "BTC",
+      "name": "Bitcoin",
+      "category": "Crypto",
+      "coin": "BTC",
+      "perp": 0,
+      "pxDecimals": 1
+    },
+    {
+      "place": 2,
+      "asset": "ETH",
+      "name": "Ethereum",
+      "category": "Crypto",
+      "coin": "ETH",
+      "perp": 1,
+      "pxDecimals": 2
+    },
+    {
+      "place": 3,
+      "asset": "NEAR",
+      "name": "NEAR Protocol",
+      "category": "Crypto",
+      "coin": "NEAR",
+      "perp": 74,
+      "pxDecimals": 5
+    },
+    {
+      "place": 4,
+      "asset": "ZEC",
+      "name": "Zcash",
+      "category": "Crypto",
+      "coin": "ZEC",
+      "perp": 214,
+      "pxDecimals": 4
+    },
+    {
+      "place": 5,
+      "asset": "SOL",
+      "name": "Solana",
+      "category": "Crypto",
+      "coin": "SOL",
+      "perp": 5,
+      "pxDecimals": 4
+    },
+    {
+      "place": 6,
+      "asset": "GOLD",
+      "name": "Gold",
+      "category": "Commodity",
+      "coin": "xyz:GOLD",
+      "perp": 10003,
+      "pxDecimals": 2
+    },
+    {
+      "place": 7,
+      "asset": "NVDA",
+      "name": "NVIDIA",
+      "category": "US stock / ETF",
+      "coin": "xyz:NVDA",
+      "perp": 10002,
+      "pxDecimals": 3
+    },
+    {
+      "place": 8,
+      "asset": "XYZ100",
+      "name": "XYZ100 US tech index",
+      "category": "Index",
+      "coin": "xyz:XYZ100",
+      "perp": 10000,
+      "pxDecimals": 2
+    },
+    {
+      "place": 9,
+      "asset": "ANT",
+      "name": "Anthropic",
+      "category": "US stock / ETF",
+      "coin": "xyz:ANT",
+      "perp": 10138,
+      "pxDecimals": 4
+    },
+    {
+      "place": 10,
+      "asset": "SP500",
+      "name": "S&P 500",
+      "category": "Index",
+      "coin": "xyz:SP500",
+      "perp": 10052,
+      "pxDecimals": 3
+    },
+    {
+      "place": 11,
+      "asset": "SKHX",
+      "name": "SK hynix (KRX)",
+      "category": "Korea stock",
+      "coin": "xyz:SKHX",
+      "perp": 10022,
+      "pxDecimals": 3
+    },
+    {
+      "place": 12,
+      "asset": "MU",
+      "name": "Micron",
+      "category": "US stock / ETF",
+      "coin": "xyz:MU",
+      "perp": 10015,
+      "pxDecimals": 3
+    },
+    {
+      "place": 13,
+      "asset": "BRENTOIL",
+      "name": "Brent crude",
+      "category": "Commodity",
+      "coin": "xyz:BRENTOIL",
+      "perp": 10049,
+      "pxDecimals": 4
+    },
+    {
+      "place": 14,
+      "asset": "GOOGL",
+      "name": "Alphabet",
+      "category": "US stock / ETF",
+      "coin": "xyz:GOOGL",
+      "perp": 10012,
+      "pxDecimals": 3
+    },
+    {
+      "place": 15,
+      "asset": "SILVER",
+      "name": "Silver",
+      "category": "Commodity",
+      "coin": "xyz:SILVER",
+      "perp": 10026,
+      "pxDecimals": 4
+    },
+    {
+      "place": 16,
+      "asset": "CL",
+      "name": "WTI crude",
+      "category": "Commodity",
+      "coin": "xyz:CL",
+      "perp": 10029,
+      "pxDecimals": 3
+    },
+    {
+      "place": 17,
+      "asset": "SPCX",
+      "name": "SpaceX",
+      "category": "US stock / ETF",
+      "coin": "xyz:SPCX",
+      "perp": 10076,
+      "pxDecimals": 4
+    },
+    {
+      "place": 18,
+      "asset": "SKHY",
+      "name": "SK hynix ADS",
+      "category": "US stock / ETF",
+      "coin": "xyz:SKHY",
+      "perp": 10099,
+      "pxDecimals": 4
+    },
+    {
+      "place": 19,
+      "asset": "DRAM",
+      "name": "Roundhill Memory ETF",
+      "category": "US stock / ETF",
+      "coin": "xyz:DRAM",
+      "perp": 10065,
+      "pxDecimals": 5
+    },
+    {
+      "place": 20,
+      "asset": "SOXL",
+      "name": "Semis Bull 3x ETF",
+      "category": "US stock / ETF",
+      "coin": "xyz:SOXL",
+      "perp": 10107,
+      "pxDecimals": 4
+    },
+    {
+      "place": 21,
+      "asset": "SNDK",
+      "name": "Sandisk",
+      "category": "US stock / ETF",
+      "coin": "xyz:SNDK",
+      "perp": 10016,
+      "pxDecimals": 3
+    },
+    {
+      "place": 22,
+      "asset": "ENA",
+      "name": "Ethena",
+      "category": "Crypto",
+      "coin": "ENA",
+      "perp": 122,
+      "pxDecimals": 6
+    },
+    {
+      "place": 23,
+      "asset": "XRP",
+      "name": "XRP",
+      "category": "Crypto",
+      "coin": "XRP",
+      "perp": 25,
+      "pxDecimals": 6
+    },
+    {
+      "place": 24,
+      "asset": "TSLA",
+      "name": "Tesla",
+      "category": "US stock / ETF",
+      "coin": "xyz:TSLA",
+      "perp": 10001,
+      "pxDecimals": 3
+    },
+    {
+      "place": 25,
+      "asset": "NBIS",
+      "name": "Nebius",
+      "category": "US stock / ETF",
+      "coin": "xyz:NBIS",
+      "perp": 10086,
+      "pxDecimals": 4
+    },
+    {
+      "place": 26,
+      "asset": "CRCL",
+      "name": "Circle",
+      "category": "US stock / ETF",
+      "coin": "xyz:CRCL",
+      "perp": 10018,
+      "pxDecimals": 3
+    },
+    {
+      "place": 27,
+      "asset": "AAPL",
+      "name": "Apple",
+      "category": "US stock / ETF",
+      "coin": "xyz:AAPL",
+      "perp": 10009,
+      "pxDecimals": 3
+    },
+    {
+      "place": 28,
+      "asset": "META",
+      "name": "Meta",
+      "category": "US stock / ETF",
+      "coin": "xyz:META",
+      "perp": 10008,
+      "pxDecimals": 3
+    },
+    {
+      "place": 29,
+      "asset": "PUMP",
+      "name": "Pump.fun",
+      "category": "Crypto",
+      "coin": "PUMP",
+      "perp": 200,
+      "pxDecimals": 6
+    },
+    {
+      "place": 30,
+      "asset": "INTC",
+      "name": "Intel",
+      "category": "US stock / ETF",
+      "coin": "xyz:INTC",
+      "perp": 10005,
+      "pxDecimals": 4
+    },
+    {
+      "place": 31,
+      "asset": "NET",
+      "name": "Cloudflare",
+      "category": "US stock / ETF",
+      "coin": "xyz:NET",
+      "perp": 10110,
+      "pxDecimals": 4
+    },
+    {
+      "place": 32,
+      "asset": "SMSN",
+      "name": "Samsung Electronics",
+      "category": "Korea stock",
+      "coin": "xyz:SMSN",
+      "perp": 10034,
+      "pxDecimals": 3
+    },
+    {
+      "place": 33,
+      "asset": "XMR",
+      "name": "Monero",
+      "category": "Crypto",
+      "coin": "XMR",
+      "perp": 224,
+      "pxDecimals": 3
+    },
+    {
+      "place": 34,
+      "asset": "LIT",
+      "name": "Lighter",
+      "category": "Crypto",
+      "coin": "LIT",
+      "perp": 223,
+      "pxDecimals": 6
+    },
+    {
+      "place": 35,
+      "asset": "VVV",
+      "name": "Venice",
+      "category": "Crypto",
+      "coin": "VVV",
+      "perp": 178,
+      "pxDecimals": 4
+    },
+    {
+      "place": 36,
+      "asset": "NATGAS",
+      "name": "Natural gas",
+      "category": "Commodity",
+      "coin": "xyz:NATGAS",
+      "perp": 10031,
+      "pxDecimals": 5
+    },
+    {
+      "place": 37,
+      "asset": "MSTR",
+      "name": "Strategy",
+      "category": "US stock / ETF",
+      "coin": "xyz:MSTR",
+      "perp": 10017,
+      "pxDecimals": 3
+    },
+    {
+      "place": 38,
+      "asset": "UNITREE",
+      "name": "Unitree Robotics",
+      "category": "China stock",
+      "coin": "xyz:UNITREE",
+      "perp": 10104,
+      "pxDecimals": 4
+    },
+    {
+      "place": 39,
+      "asset": "AMZN",
+      "name": "Amazon",
+      "category": "US stock / ETF",
+      "coin": "xyz:AMZN",
+      "perp": 10013,
+      "pxDecimals": 3
+    },
+    {
+      "place": 40,
+      "asset": "EWY",
+      "name": "MSCI South Korea ETF",
+      "category": "US stock / ETF",
+      "coin": "xyz:EWY",
+      "perp": 10047,
+      "pxDecimals": 3
+    },
+    {
+      "place": 41,
+      "asset": "AMD",
+      "name": "AMD",
+      "category": "US stock / ETF",
+      "coin": "xyz:AMD",
+      "perp": 10014,
+      "pxDecimals": 3
+    },
+    {
+      "place": 42,
+      "asset": "AAVE",
+      "name": "Aave",
+      "category": "Crypto",
+      "coin": "AAVE",
+      "perp": 28,
+      "pxDecimals": 4
+    },
+    {
+      "place": 43,
+      "asset": "STRK",
+      "name": "Starknet",
+      "category": "Crypto",
+      "coin": "STRK",
+      "perp": 113,
+      "pxDecimals": 5
+    },
+    {
+      "place": 44,
+      "asset": "ADA",
+      "name": "Cardano",
+      "category": "Crypto",
+      "coin": "ADA",
+      "perp": 65,
+      "pxDecimals": 6
+    },
+    {
+      "place": 45,
+      "asset": "EUR",
+      "name": "EUR/USD",
+      "category": "FX",
+      "coin": "xyz:EUR",
+      "perp": 10025,
+      "pxDecimals": 5
+    },
+    {
+      "place": 46,
+      "asset": "MSFT",
+      "name": "Microsoft",
+      "category": "US stock / ETF",
+      "coin": "xyz:MSFT",
+      "perp": 10010,
+      "pxDecimals": 3
+    },
+    {
+      "place": 47,
+      "asset": "ORCL",
+      "name": "Oracle",
+      "category": "US stock / ETF",
+      "coin": "xyz:ORCL",
+      "perp": 10011,
+      "pxDecimals": 3
+    },
+    {
+      "place": 48,
+      "asset": "KPEPE",
+      "name": "kPEPE (1000 PEPE)",
+      "category": "Crypto",
+      "coin": "kPEPE",
+      "perp": 15,
+      "pxDecimals": 6
+    },
+    {
+      "place": 49,
+      "asset": "BNB",
+      "name": "BNB",
+      "category": "Crypto",
+      "coin": "BNB",
+      "perp": 7,
+      "pxDecimals": 3
+    },
+    {
+      "place": 50,
+      "asset": "CXMT",
+      "name": "CXMT (ChangXin Memory)",
+      "category": "China stock",
+      "coin": "xyz:CXMT",
+      "perp": 10101,
+      "pxDecimals": 5
+    },
+    {
+      "place": 51,
+      "asset": "TSM",
+      "name": "TSMC ADR",
+      "category": "US stock / ETF",
+      "coin": "xyz:TSM",
+      "perp": 10023,
+      "pxDecimals": 3
+    },
+    {
+      "place": 52,
+      "asset": "LINK",
+      "name": "Chainlink",
+      "category": "Crypto",
+      "coin": "LINK",
+      "perp": 18,
+      "pxDecimals": 5
+    },
+    {
+      "place": 53,
+      "asset": "JPY",
+      "name": "USD/JPY",
+      "category": "FX",
+      "coin": "xyz:JPY",
+      "perp": 10024,
+      "pxDecimals": 4
+    },
+    {
+      "place": 54,
+      "asset": "DOGE",
+      "name": "Dogecoin",
+      "category": "Crypto",
+      "coin": "DOGE",
+      "perp": 12,
+      "pxDecimals": 6
+    },
+    {
+      "place": 55,
+      "asset": "WLD",
+      "name": "Worldcoin",
+      "category": "Crypto",
+      "coin": "WLD",
+      "perp": 31,
+      "pxDecimals": 5
+    },
+    {
+      "place": 56,
+      "asset": "SOXS",
+      "name": "Semis Bear 3x ETF",
+      "category": "US stock / ETF",
+      "coin": "xyz:SOXS",
+      "perp": 10147,
+      "pxDecimals": 5
+    },
+    {
+      "place": 57,
+      "asset": "CBRS",
+      "name": "Cerebras",
+      "category": "US stock / ETF",
+      "coin": "xyz:CBRS",
+      "perp": 10066,
+      "pxDecimals": 4
+    },
+    {
+      "place": 58,
+      "asset": "ONDO",
+      "name": "Ondo",
+      "category": "Crypto",
+      "coin": "ONDO",
+      "perp": 106,
+      "pxDecimals": 6
+    },
+    {
+      "place": 59,
+      "asset": "ZRO",
+      "name": "LayerZero",
+      "category": "Crypto",
+      "coin": "ZRO",
+      "perp": 46,
+      "pxDecimals": 5
+    },
+    {
+      "place": 60,
+      "asset": "HOOD",
+      "name": "Robinhood",
+      "category": "US stock / ETF",
+      "coin": "xyz:HOOD",
+      "perp": 10004,
+      "pxDecimals": 3
+    },
+    {
+      "place": 61,
+      "asset": "PURRDAT",
+      "name": "Hyperliquid Strategies",
+      "category": "US stock / ETF",
+      "coin": "xyz:PURRDAT",
+      "perp": 10060,
+      "pxDecimals": 6
+    },
+    {
+      "place": 62,
+      "asset": "XPL",
+      "name": "Plasma",
+      "category": "Crypto",
+      "coin": "XPL",
+      "perp": 203,
+      "pxDecimals": 6
+    },
+    {
+      "place": 63,
+      "asset": "KIOXIA",
+      "name": "Kioxia",
+      "category": "Japan stock",
+      "coin": "xyz:KIOXIA",
+      "perp": 10046,
+      "pxDecimals": 3
+    }
+  ]
+}

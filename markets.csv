@@ -1,0 +1,65 @@
+place,asset,name,category,hyperliquid_coin,perp,px_decimals,divide_raw_by
+0,HYPE,Hyperliquid,Crypto,HYPE,159,4,10000
+1,BTC,Bitcoin,Crypto,BTC,0,1,10
+2,ETH,Ethereum,Crypto,ETH,1,2,100
+3,NEAR,NEAR Protocol,Crypto,NEAR,74,5,100000
+4,ZEC,Zcash,Crypto,ZEC,214,4,10000
+5,SOL,Solana,Crypto,SOL,5,4,10000
+6,GOLD,Gold,Commodity,xyz:GOLD,10003,2,100
+7,NVDA,NVIDIA,US stock / ETF,xyz:NVDA,10002,3,1000
+8,XYZ100,XYZ100 US tech index,Index,xyz:XYZ100,10000,2,100
+9,ANT,Anthropic,US stock / ETF,xyz:ANT,10138,4,10000
+10,SP500,S&P 500,Index,xyz:SP500,10052,3,1000
+11,SKHX,SK hynix (KRX),Korea stock,xyz:SKHX,10022,3,1000
+12,MU,Micron,US stock / ETF,xyz:MU,10015,3,1000
+13,BRENTOIL,Brent crude,Commodity,xyz:BRENTOIL,10049,4,10000
+14,GOOGL,Alphabet,US stock / ETF,xyz:GOOGL,10012,3,1000
+15,SILVER,Silver,Commodity,xyz:SILVER,10026,4,10000
+16,CL,WTI crude,Commodity,xyz:CL,10029,3,1000
+17,SPCX,SpaceX,US stock / ETF,xyz:SPCX,10076,4,10000
+18,SKHY,SK hynix ADS,US stock / ETF,xyz:SKHY,10099,4,10000
+19,DRAM,Roundhill Memory ETF,US stock / ETF,xyz:DRAM,10065,5,100000
+20,SOXL,Semis Bull 3x ETF,US stock / ETF,xyz:SOXL,10107,4,10000
+21,SNDK,Sandisk,US stock / ETF,xyz:SNDK,10016,3,1000
+22,ENA,Ethena,Crypto,ENA,122,6,1000000
+23,XRP,XRP,Crypto,XRP,25,6,1000000
+24,TSLA,Tesla,US stock / ETF,xyz:TSLA,10001,3,1000
+25,NBIS,Nebius,US stock / ETF,xyz:NBIS,10086,4,10000
+26,CRCL,Circle,US stock / ETF,xyz:CRCL,10018,3,1000
+27,AAPL,Apple,US stock / ETF,xyz:AAPL,10009,3,1000
+28,META,Meta,US stock / ETF,xyz:META,10008,3,1000
+29,PUMP,Pump.fun,Crypto,PUMP,200,6,1000000
+30,INTC,Intel,US stock / ETF,xyz:INTC,10005,4,10000
+31,NET,Cloudflare,US stock / ETF,xyz:NET,10110,4,10000
+32,SMSN,Samsung Electronics,Korea stock,xyz:SMSN,10034,3,1000
+33,XMR,Monero,Crypto,XMR,224,3,1000
+34,LIT,Lighter,Crypto,LIT,223,6,1000000
+35,VVV,Venice,Crypto,VVV,178,4,10000
+36,NATGAS,Natural gas,Commodity,xyz:NATGAS,10031,5,100000
+37,MSTR,Strategy,US stock / ETF,xyz:MSTR,10017,3,1000
+38,UNITREE,Unitree Robotics,China stock,xyz:UNITREE,10104,4,10000
+39,AMZN,Amazon,US stock / ETF,xyz:AMZN,10013,3,1000
+40,EWY,MSCI South Korea ETF,US stock / ETF,xyz:EWY,10047,3,1000
+41,AMD,AMD,US stock / ETF,xyz:AMD,10014,3,1000
+42,AAVE,Aave,Crypto,AAVE,28,4,10000
+43,STRK,Starknet,Crypto,STRK,113,5,100000
+44,ADA,Cardano,Crypto,ADA,65,6,1000000
+45,EUR,EUR/USD,FX,xyz:EUR,10025,5,100000
+46,MSFT,Microsoft,US stock / ETF,xyz:MSFT,10010,3,1000
+47,ORCL,Oracle,US stock / ETF,xyz:ORCL,10011,3,1000
+48,KPEPE,kPEPE (1000 PEPE),Crypto,kPEPE,15,6,1000000
+49,BNB,BNB,Crypto,BNB,7,3,1000
+50,CXMT,CXMT (ChangXin Memory),China stock,xyz:CXMT,10101,5,100000
+51,TSM,TSMC ADR,US stock / ETF,xyz:TSM,10023,3,1000
+52,LINK,Chainlink,Crypto,LINK,18,5,100000
+53,JPY,USD/JPY,FX,xyz:JPY,10024,4,10000
+54,DOGE,Dogecoin,Crypto,DOGE,12,6,1000000
+55,WLD,Worldcoin,Crypto,WLD,31,5,100000
+56,SOXS,Semis Bear 3x ETF,US stock / ETF,xyz:SOXS,10147,5,100000
+57,CBRS,Cerebras,US stock / ETF,xyz:CBRS,10066,4,10000
+58,ONDO,Ondo,Crypto,ONDO,106,6,1000000
+59,ZRO,LayerZero,Crypto,ZRO,46,5,100000
+60,HOOD,Robinhood,US stock / ETF,xyz:HOOD,10004,3,1000
+61,PURRDAT,Hyperliquid Strategies,US stock / ETF,xyz:PURRDAT,10060,6,1000000
+62,XPL,Plasma,Crypto,XPL,203,6,1000000
+63,KIOXIA,Kioxia,Japan stock,xyz:KIOXIA,10046,3,1000
